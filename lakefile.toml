@@ -13,7 +13,7 @@ rev = "a19a4133bcecbada21abc64a45e30c4fab30dc3d"
 [[lean_lib]]
 name = "WisemanProofSupport"
 roots = ["WisemanVCDim"]
-globs = ["WisemanVCDim.+"]
+globs = ["WisemanVCDim", "WisemanVCDim.+"]
 
 [[lean_lib]]
 name = "Challenge"
